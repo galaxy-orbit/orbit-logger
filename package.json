@@ -1,6 +1,6 @@
 {
   "name": "@galaxy-stack/orbit-logger",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "description": "Structured logging module for Orbit framework",
   "type": "module",
   "main": "./dist/index.js",
@@ -20,8 +20,8 @@
     "changeset": "changeset"
   },
   "dependencies": {
-    "@galaxy-stack/orbit-core": "^0.3.0",
-    "@galaxy-stack/orbit-common": "^0.2.0"
+    "@galaxy-stack/orbit-core": "^0.4.0",
+    "@galaxy-stack/orbit-common": "^0.3.0"
   },
   "peerDependencies": {
     "reflect-metadata": "^0.2.0"
@@ -35,6 +35,9 @@
     "json-logging"
   ],
   "author": "Orbit Team",
+  "sideEffects": [
+    "./dist/index.js"
+  ],
   "license": "MIT",
   "publishConfig": {
     "access": "public"
